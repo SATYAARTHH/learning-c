@@ -61,10 +61,17 @@
 
 
 int main(){
-  int a=5;
-  int b=a==5;
-  printf("%d\n",b);//booleans is 1/- in c
-  printf("%s","true");
+  // int a=5;
+  // int b=a==5;
+  // printf("%d\n",b);//booleans is 1/- in c
+  // printf("%s","true");
+  if(1-1){
+    printf("%s\n","this will never will be printed");
+  }
+  else{
+        printf("%s\n","this  will be printed");
+  }
+
 
 
 }
