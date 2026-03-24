@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/satyarth/Desktop/c-language/basics-101/main'
+relocations:     []
+...
